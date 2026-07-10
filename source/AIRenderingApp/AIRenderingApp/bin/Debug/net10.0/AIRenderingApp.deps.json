@@ -1,0 +1,73 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "AIRenderingApp/1.0.0": {
+        "dependencies": {
+          "Newtonsoft.Json": "13.0.4",
+          "tryAGI.Replicate": "1.0.7-dev.117",
+          "tryAGI.Replicate.Models": "0.1.0"
+        },
+        "runtime": {
+          "AIRenderingApp.dll": {}
+        }
+      },
+      "Newtonsoft.Json/13.0.4": {
+        "runtime": {
+          "lib/net6.0/Newtonsoft.Json.dll": {
+            "assemblyVersion": "13.0.0.0",
+            "fileVersion": "13.0.4.30916"
+          }
+        }
+      },
+      "tryAGI.Replicate/1.0.7-dev.117": {
+        "runtime": {
+          "lib/net10.0/Replicate.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.7.0"
+          }
+        }
+      },
+      "tryAGI.Replicate.Models/0.1.0": {
+        "runtime": {
+          "lib/net8.0/Replicate.Models.dll": {
+            "assemblyVersion": "0.1.0.0",
+            "fileVersion": "0.1.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AIRenderingApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Newtonsoft.Json/13.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pdgNNMai3zv51W5aq268sujXUyx7SNdE2bj1wZcWjAQrKMFZV260lbqYop1d2GM67JI1huLRwxo9ZqnfF/lC6A==",
+      "path": "newtonsoft.json/13.0.4",
+      "hashPath": "newtonsoft.json.13.0.4.nupkg.sha512"
+    },
+    "tryAGI.Replicate/1.0.7-dev.117": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-S+nO4PEfA7Xc+wSHW7pgLDO0iztWFZvtBLcs+TqgI7t5BblbNJSbYuvRq8gs2mi1GN3hVj96F1TfFq/mkMo4Ng==",
+      "path": "tryagi.replicate/1.0.7-dev.117",
+      "hashPath": "tryagi.replicate.1.0.7-dev.117.nupkg.sha512"
+    },
+    "tryAGI.Replicate.Models/0.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3zjvcFSBMu80xmOdgeM5Y60c4VyqVXdYwPN0mpC9scFDbS7IzGA9PAbjMXDzJyX9oz9X84rrTmQq2hDL/PZKTQ==",
+      "path": "tryagi.replicate.models/0.1.0",
+      "hashPath": "tryagi.replicate.models.0.1.0.nupkg.sha512"
+    }
+  }
+}

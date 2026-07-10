@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>cbb016f7-915a-4aa3-a0dc-f7145f8afa91</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="tryAGI.Replicate" Version="1.0.7-dev.117" />
+    <PackageReference Include="tryAGI.Replicate.Models" Version="0.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\images\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\css\ef25e0f54db3ae053e4ba38ae8007d71.min.css" />
+    <None Include="wwwroot\css\style.css" />
+    <None Include="wwwroot\lib2\93e737d27a0e04fb71d94fa26a089ca2.min.js.download" />
+    <None Include="wwwroot\lib2\custom-cursor.js.download" />
+    <None Include="wwwroot\lib2\gsap.min.js.download" />
+    <None Include="wwwroot\lib2\iframe_api" />
+    <None Include="wwwroot\lib2\jquery-migrate.min.js.download" />
+    <None Include="wwwroot\lib2\jquery.min.js.download" />
+    <None Include="wwwroot\lib2\Logo-white-vector-main-small.png" />
+    <None Include="wwwroot\lib2\mlb-gsap-animations.js.download" />
+    <None Include="wwwroot\lib2\Portfolio-single.png" />
+    <None Include="wwwroot\lib2\ScrollTrigger.min.js.download" />
+    <None Include="wwwroot\lib2\Slider-1.png" />
+    <None Include="wwwroot\lib2\Slider-2.png" />
+    <None Include="wwwroot\lib2\SplitText.min.js.download" />
+    <None Include="wwwroot\lib2\wp-emoji-release.min.js.download" />
+    <None Include="wwwroot\lib2\www-widgetapi.js.download" />
+  </ItemGroup>
+
+</Project>

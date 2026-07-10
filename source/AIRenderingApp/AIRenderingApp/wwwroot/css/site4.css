@@ -1,0 +1,172 @@
+﻿/*
+Theme Name: Avada Child
+Description: Child theme for Avada theme
+Author: ThemeFusion
+Author URI: https://theme-fusion.com
+Template: Avada
+Version: 1.0.0
+Text Domain:  Avada
+*/
+
+/* â”€â”€ 1. Hide the native cursor globally â”€â”€ */
+*, *::before, *::after {
+    cursor: auto !important;
+}
+
+/* â”€â”€ 2. Cursor elements â”€â”€ */
+#cursor-dot {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 8px;
+    height: 8px;
+    background: #E0BF03; /* â† change to your brand colour */
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 999999;
+    transform: translate(-50%, -50%);
+    transition: width 0.15s ease, height 0.15s ease, background 0.2s ease, opacity 0.3s ease;
+    will-change: transform;
+}
+
+#cursor-ring {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 46px;
+    height: 46px;
+    border: 2px solid #E0BF03; /* â† match brand colour */
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 999998;
+    transform: translate(-50%, -50%);
+    transition: width 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94), height 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94), border-color 0.2s ease, opacity 0.3s ease, background 0.2s ease;
+    will-change: transform;
+}
+
+/* â”€â”€ 3. Hover state â€” links, buttons, [data-cursor] â”€â”€ */
+#cursor-dot.is-hovering {
+    width: 6px;
+    height: 6px;
+    background: #E0BF03; /* â† accent colour */
+}
+
+#cursor-ring.is-hovering {
+    width: 52px;
+    height: 52px;
+    border-color: #E0BF03;
+    border-width: 2px;
+    background: rgba(212, 170, 60, 0.08);
+}
+
+/* â”€â”€ 4. Click / mousedown state â”€â”€ */
+#cursor-dot.is-clicking {
+    width: 12px;
+    height: 12px;
+    background: #E0BF03;
+    transition: width 0.08s, height 0.08s;
+}
+
+#cursor-ring.is-clicking {
+    width: 28px;
+    height: 28px;
+    border-color: #E0BF03;
+    transition: width 0.08s, height 0.08s;
+}
+
+/* â”€â”€ 5. Text / input state â”€â”€ */
+#cursor-dot.is-text {
+    width: 2px;
+    height: 22px;
+    border-radius: 1px;
+    background: #E0BF03;
+}
+
+#cursor-ring.is-text {
+    opacity: 0;
+}
+
+/* â”€â”€ 6. Hidden when mouse leaves window â”€â”€ */
+#cursor-dot.is-hidden,
+#cursor-ring.is-hidden {
+    opacity: 0;
+}
+
+/* â”€â”€ 7. Optional: cursor label (shows on [data-cursor-label]) â”€â”€ */
+#cursor-label {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 999997;
+    font-family: 'Barlow', sans-serif; /* match your theme */
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #E0BF03;
+    background: #E0BF03;
+    padding: 4px 10px;
+    border-radius: 100px;
+    white-space: nowrap;
+    transform: translate(18px, -50%);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    will-change: transform;
+}
+
+    #cursor-label.visible {
+        opacity: 1;
+    }
+
+/*GSAP Stuff*/
+
+header.mlb-header--scrolled {
+    background: rgba(0, 0, 0, 0.95);
+    box-shadow: 0 2px 24px rgba(0,0,0,0.4);
+    padding-top: 12px;
+    padding-bottom: 12px;
+    transition: background 0.35s ease, padding 0.35s ease, box-shadow 0.35s ease;
+}
+
+.mlb-card,
+.mlb-image-wrap {
+    overflow: hidden;
+}
+
+.faq-answer {
+    height: 0;
+    opacity: 0;
+    overflow: hidden;
+}
+
+.mlb-nav-link {
+    position: relative;
+}
+
+    .mlb-nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: -2px;
+        left: 0;
+        width: 100%;
+        height: 1px;
+        background: currentColor;
+        transform: scaleX(0);
+        transform-origin: right center;
+        transition: transform 0.28s ease;
+    }
+
+    .mlb-nav-link:hover::after {
+        transform: scaleX(1);
+        transform-origin: left center;
+    }
+
+.rotate-text {
+    /* Rotates the element 45 degrees clockwise */
+    transform: rotate(-90deg);
+    /* Ensures the element behaves like a block for transformation, while maintaining flow */
+    display: inline-block;
+    /* Optional: change the pivot point (default is center) */
+    transform-origin: center;
+}

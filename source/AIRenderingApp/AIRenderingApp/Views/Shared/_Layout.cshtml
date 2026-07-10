@@ -1,0 +1,160 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - AIRenderingApp</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/AIRenderingApp.styles.css" asp-append-version="true" />
+    <link href="~/css/site2.css" rel="stylesheet" />
+    <link href="~/css/site3.css" rel="stylesheet" />
+    <link href="~/css/site4.css" rel="stylesheet" />
+    <link href="~/css/ef25e0f54db3ae053e4ba38ae8007d71.min.css" rel="stylesheet" />
+    <link href="~/css/style.css" rel="stylesheet" />
+
+    <script src="~/lib2/93e737d27a0e04fb71d94fa26a089ca2.min.js"></script>
+    <script src="~/lib2/custom-cursor.js"></script>
+    <script src="~/lib2/gsap.min.js"></script>
+    <script src="~/lib2/jquery.min.js"></script>
+    <script src="~/lib2/jquery-migrate.min.js"></script>
+    <script src="~/lib2/mlb-gsap-animations.js"></script>
+    <script src="~/lib2/scrolltrigger.min.js"></script>
+    <script src="~/lib2/splittext.min.js"></script>
+    <script src="~/lib2/wp-emoji-release.min.js"></script>
+    <script src="~/lib2/www-widgetapi.js"></script>
+</head>
+<body>
+        <header class="fusion-header-wrapper" style="position: fixed; width: 100%">
+        <div
+            class="fusion-header-v1 fusion-logo-alignment fusion-logo-left fusion-sticky-menu- fusion-sticky-logo- fusion-mobile-logo-  fusion-mobile-menu-design-flyout fusion-header-has-flyout-menu">
+            <div class="fusion-header-sticky-height"></div>
+            <div class="fusion-header">
+                <div class="fusion-row">
+                    <div class="fusion-header-has-flyout-menu-content">
+                        <div class="fusion-logo" data-margin-top="0px" data-margin-bottom="0px" data-margin-left="0px"
+                            data-margin-right="0px">
+                            <a class="fusion-logo-link" href="https://mlbcreatives.co.za/wordpress/">
+                                <!-- standard logo -->
+                                <img src="https://mlbcreatives.co.za/wordpress/wp-content/uploads/2026/04/Logo-white-vector-main-small.png"
+                                    srcset="https://mlbcreatives.co.za/wordpress/wp-content/uploads/2026/04/Logo-white-vector-main-small.png 1x"
+                                    width="85" height="70" alt="MLB Creatives Logo" data-retina_logo_url
+                                    class="fusion-standard-logo">
+                            </a>
+                        </div>
+                        <nav class="fusion-main-menu" aria-label="Main Menu">
+                            <div class="fusion-overlay-search">
+                                <form role="search" class="searchform fusion-search-form  fusion-search-form-clean"
+                                    method="get" action="https://mlbcreatives.co.za/wordpress/">
+                                    <div class="fusion-search-form-content">
+                                        <div class="fusion-search-field search-field">
+                                            <label>
+                                                <span class="screen-reader-text">Search
+                                                    for:</span>
+                                                <input type="search" value name="s" class="s" placeholder="Search..."
+                                                    required aria-required="true" aria-label="Search...">
+                                            </label>
+                                        </div>
+                                        <div class="fusion-search-button search-button">
+                                            <input type="submit" class="fusion-search-submit searchsubmit"
+                                                aria-label="Search" value="">
+                                        </div>
+                                    </div>
+                                </form>
+                                <div class="fusion-search-spacer"></div><a href="#" role="button"
+                                    aria-label="Close Search" class="fusion-close-search"></a>
+                            </div>
+                            <ul id="menu-avada-setup-menu" class="fusion-menu">
+                                <li id="menu-item-38"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-17 current_page_item menu-item-38"
+                                    data-item-id="38"><a href="https://mlbcreatives.co.za/wordpress/"
+                                        class="fusion-bottombar-highlight"><span class="menu-text">Home</span></a></li>
+                                <li id="menu-item-317"
+                                    class="menu-item menu-item-type-custom menu-item-object-custom menu-item-317"
+                                    data-item-id="317"><a href="#" class="fusion-bottombar-highlight"><span
+                                            class="menu-text">About</span></a></li>
+                                <li id="menu-item-1446"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1446"
+                                    data-item-id="1446"><a href="https://mlbcreatives.co.za/wordpress/portfolio/"
+                                        class="fusion-bottombar-highlight"><span class="menu-text">Portfolio</span></a>
+                                </li>
+                                <li id="menu-item-319"
+                                    class="menu-item menu-item-type-custom menu-item-object-custom menu-item-319"
+                                    data-item-id="319"><a href="#" class="fusion-bottombar-highlight"><span
+                                            class="menu-text">Services</span></a></li>
+                                <li id="menu-item-1326"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1326"
+                                    data-item-id="1326"><a href="https://mlbcreatives.co.za/wordpress/contact/"
+                                        class="fusion-bottombar-highlight"><span class="menu-text">Contact</span></a>
+                                </li>
+                                <li id="menu-item-1327"
+                                    class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1327 fusion-menu-item-button"
+                                    data-item-id="1327"><a href="https://mlbcreatives.co.za/wordpress/contact/"
+                                        class="fusion-bottombar-highlight"><span
+                                            class="menu-text fusion-button button-default button-small">Start
+                                            Your
+                                            Project</span></a></li>
+                            </ul>
+                        </nav>
+                        <div class="fusion-flyout-menu-icons fusion-flyout-mobile-menu-icons">
+
+                            <a class="fusion-flyout-menu-toggle" aria-hidden="true" aria-label="Toggle Menu" href="#">
+                                <div class="fusion-toggle-icon-line"></div>
+                                <div class="fusion-toggle-icon-line"></div>
+                                <div class="fusion-toggle-icon-line"></div>
+                            </a>
+                        </div>
+
+                        <div class="fusion-flyout-menu-bg" style="visibility:hidden"></div>
+
+                        <nav class="fusion-mobile-nav-holder fusion-flyout-menu fusion-flyout-mobile-menu"
+                            aria-label="Main Menu Mobile">
+                            <ul id="mobile-menu-avada-setup-menu" class="fusion-menu">
+                                <li id="mobile-menu-item-38"
+                                    class="fusion-mobile-nav-item fusion-mobile-current-nav-item" data-item-id="38"
+                                    style><a href="https://mlbcreatives.co.za/wordpress/"
+                                        class="fusion-bottombar-highlight"><span class="menu-text">Home</span></a></li>
+                                <li id="mobile-menu-item-317" class="fusion-mobile-nav-item" data-item-id="317" style><a
+                                        href="#" class="fusion-bottombar-highlight"><span
+                                            class="menu-text">About</span></a></li>
+                                <li id="mobile-menu-item-1446" class="fusion-mobile-nav-item" data-item-id="1446" style>
+                                    <a href="https://mlbcreatives.co.za/wordpress/portfolio/"
+                                        class="fusion-bottombar-highlight"><span class="menu-text">Portfolio</span></a>
+                                </li>
+                                <li id="mobile-menu-item-319" class="fusion-mobile-nav-item" data-item-id="319" style><a
+                                        href="#" class="fusion-bottombar-highlight"><span
+                                            class="menu-text">Services</span></a></li>
+                                <li id="mobile-menu-item-1326" class="fusion-mobile-nav-item" data-item-id="1326" style>
+                                    <a href="https://mlbcreatives.co.za/wordpress/contact/"
+                                        class="fusion-bottombar-highlight"><span class="menu-text">Contact</span></a>
+                                </li>
+                                <li id="mobile-menu-item-1327" class="fusion-mobile-nav-item" data-item-id="1327" style>
+                                    <a href="https://mlbcreatives.co.za/wordpress/contact/"
+                                        class="fusion-bottombar-highlight"><span class="menu-text">Start Your
+                                            Project</span></a></li>
+                            </ul>
+                        </nav>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="fusion-clearfix"></div>
+    </header>
+<div style="background-color: #0f0f0f";">
+    <main role="main" class="pb-3" >
+        @RenderBody()
+    </main>
+</div>
+
+<footer class="border-top footer text-muted">
+    <div class="container">
+        &copy; 2026 - AIRenderingApp - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+    </div>
+</footer>
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="~/js/site.js" asp-append-version="true"></script>
+@await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
