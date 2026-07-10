@@ -125,11 +125,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Code\\2026\\AI\\source\\AIRenderingApp\\AIRenderingApp\\AIRenderingApp.csproj",
+      "projectUniqueName": "C:\\Users\\kuros\\OneDrive\\Documents\\Projects\\MLB AI\\MLB-AI-Rendering\\source\\AIRenderingApp\\AIRenderingApp\\AIRenderingApp.csproj",
       "projectName": "AIRenderingApp",
-      "projectPath": "C:\\Code\\2026\\AI\\source\\AIRenderingApp\\AIRenderingApp\\AIRenderingApp.csproj",
+      "projectPath": "C:\\Users\\kuros\\OneDrive\\Documents\\Projects\\MLB AI\\MLB-AI-Rendering\\source\\AIRenderingApp\\AIRenderingApp\\AIRenderingApp.csproj",
       "packagesPath": "C:\\Users\\kuros\\.nuget\\packages\\",
-      "outputPath": "C:\\Code\\2026\\AI\\source\\AIRenderingApp\\AIRenderingApp\\obj\\",
+      "outputPath": "C:\\Users\\kuros\\OneDrive\\Documents\\Projects\\MLB AI\\MLB-AI-Rendering\\source\\AIRenderingApp\\AIRenderingApp\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

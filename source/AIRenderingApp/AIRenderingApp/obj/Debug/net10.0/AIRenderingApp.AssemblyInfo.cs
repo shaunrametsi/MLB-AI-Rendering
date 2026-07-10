@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AIRenderingApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+71f66184b67da112c46d55a8814b83e6d5f6e13d")]
 [assembly: System.Reflection.AssemblyProductAttribute("AIRenderingApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AIRenderingApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
